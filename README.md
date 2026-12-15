@@ -17,6 +17,7 @@ latent visual subgoals for action generation.
 
 ## News
 
+- **[2026/12]** 🎉 LaWAM is among just **45 out of 10,308 robot learning papers published in 2026** to reach **100+ Semantic Scholar citations**—the **top 0.44%** as of December 2026! See the [2026 Robot Learning Paper Rankings](https://jiafei1224.github.io/top10robotlearning2026.github.io/#all).
 - **[September 2026]** 🤗 LaWAM has been officially integrated into [LeRobot](https://github.com/huggingface/lerobot/blob/main/docs/source/lawam.mdx)!
 - **[September 2026]** 🎉 LaWAM has been accepted to **CoRL 2026** and has received **23 citations** within three months of its release ([Semantic Scholar](https://www.semanticscholar.org/paper/LaWAM%3A-Latent-World-Action-Models-for-Efficient-Chen-Wang/996f843abe83a075ec19dd66c7f15fe8e073380e))!
 
