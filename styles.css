@@ -241,6 +241,27 @@ a {
   padding: 78px 44px;
 }
 
+.news-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 80px;
+}
+
+.news-section .section-heading.compact {
+  margin-bottom: 0;
+}
+
+.news-section time {
+  color: var(--teal-dark);
+  font-weight: 700;
+}
+
+.news-section a {
+  color: var(--teal-dark);
+  text-underline-offset: 3px;
+}
+
 .section-copy,
 .section-heading,
 .wide-figure,
